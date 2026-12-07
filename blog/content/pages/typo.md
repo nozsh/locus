@@ -174,6 +174,18 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 {{</* /details/1 */>}}
 ```
 
+## TL;DR
+
+{{% tldr %}}
+Какой-то текст.
+{{% /tldr %}}
+
+```md
+{{%/* tldr */%}}
+...
+{{%/* /tldr */%}}
+```
+
 ## Встраивание YouTube видео
 
 {{< iframes/yt rFZHOHl-L8A "lofi hip hop radio 📚 - beats to relax/study to" >}}
