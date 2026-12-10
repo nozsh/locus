@@ -43,7 +43,7 @@ params:
   TocSide: "right"
   EnableImageZoom: true
   ListMasonry: true
-  xmas: false
+  xmas: true
   assets:
     disableHLJS: true # disable highlight.js
     disableFingerprinting: false
