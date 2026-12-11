@@ -29,6 +29,9 @@ params:
   disableScrollToTop: false
   comments: false
   # images: ["images/papermod-cover.png"]
+  # hideFooter: true
+  footer:
+    fulltext: "<span>*Echo of the old web.*</span>"
   hidemeta: false
   hideSummary: false
   UseHugoToc: true
@@ -111,14 +114,17 @@ menu:
   main:
     - identifier: contact
       name: contact
+      title: Contact
       url: /contact
       weight: 10
     - identifier: blog
       name: blog
+      title: Blog
       url: /blog
       weight: 100
     - identifier: repo
       name: repo
+      title: Repository
       url: "https://github.com/nozsh/locus?sl"
       weight: 200
     # - identifier: tags

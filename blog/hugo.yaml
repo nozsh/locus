@@ -115,18 +115,22 @@ menu:
   main:
     - identifier: search
       name: / s /
+      title: Search
       url: search/
       weight: 10
     - identifier: archives
       name: / a /
+      title: Archive
       url: archives/
       weight: 100
     - identifier: categories
       name: / c /
+      title: Categories
       url: categories/
       weight: 200
     - identifier: tags
       name: / t /
+      title: Tags
       url: tags/
       weight: 300
     - identifier: root
