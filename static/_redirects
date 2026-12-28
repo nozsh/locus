@@ -1,5 +1,7 @@
 # [source] [destination] [code]
 # /something / 302
 
+/app/ /apps/ 301
+
 /kb / 302
 /kb/* / 302

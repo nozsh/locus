@@ -11,6 +11,7 @@ theme: PaperMod
 params:
   env: production
   author: ["𝙓"]
+  parentTitleSections: ["apps"]
   llmsFullContent: false
   DateFormat: "2 Jan 2006"
   defaultTheme: auto
@@ -39,8 +40,8 @@ params:
   tocopen: true
   disableAnchoredHeadings: false
   TocSide: "right"
-  EnableImageZoom: true
-  ListMasonry: true
+  EnableImageZoom: false
+  ListMasonry: false
   xmas: false
   assets:
     disableHLJS: true # disable highlight.js
@@ -53,9 +54,9 @@ params:
     safari_pinned_tab: "fav/favicon.svg"
     looseAssetsURL: "https://cdn.nzsh.cc/"
     looseAssetsPATH: "@loose/"
-    assetsURL: "https://cdn.nzsh.cc/img/blog/"
+    assetsURL: "https://cdn.nzsh.cc/img/hub/"
     assetsPATH: "@img/"
-    assetsURL_VID: "https://cdn.nzsh.cc/vid/blog/"
+    assetsURL_VID: "https://cdn.nzsh.cc/vid/hub/"
     assetsPATH_VID: "@vid/"
   label:
     # text: "..."
@@ -117,6 +118,11 @@ menu:
       title: Contact
       url: /contact
       weight: 10
+    # - identifier: apps
+    #   name: apps
+    #   title: Apps
+    #   url: /app
+    #   weight: 50
     - identifier: blog
       name: blog
       title: Blog
@@ -191,6 +197,10 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+    extensions:
+      extras:
+        mark:
+          enable: true
   tableOfContents:
     startLevel: 2
     endLevel: 6
@@ -213,3 +223,7 @@ permalinks:
   posts: "/:contentbasename" # convert = /posts/post1 => /post1, https://gohugo.io/content-management/urls/
   pages: "/:contentbasename"
   bridges: "/:contentbasename"
+  section:
+    apps: "/app/:sections[1:]/"
+  page:
+    apps: "/app/:sections[1:]/:contentbasename/"
