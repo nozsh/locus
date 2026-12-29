@@ -33,4 +33,17 @@ src="@img//cover.pluck.webp" >}}
   <a href="https://github.com/nozsh/pluck" rel="noopener" target="moredetail">GitHub</a>
 </div>
 
----
+<div style="display:flex; align-items:center; gap:12px; margin:24px 0;">
+  <div style="flex:1; height:2px; background:var(--tertiary);"></div>
+  <mark>↓↓↓</mark>
+  <div style="flex:1; height:2px; background:var(--tertiary);"></div>
+</div>
+
+{{< imgs/img
+notp=false
+loading="eager"
+caption=""
+alt="Pluck Hero Banner"
+width="2560px"
+height="1280px"
+src="@img//pluck-hero-banner.webp" >}}
