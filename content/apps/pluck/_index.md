@@ -1,8 +1,8 @@
 ---
 # draft: true
 title: "Pluck"
-description: "Десктопное приложение для оркестрации локального инстанса Lampac."
-summary: "Десктопное приложение для оркестрации локального инстанса Lampac."
+description: "Десктопное приложение для оркестрации локального инстанса Lampac с собственным минималистичным GUI."
+summary: "Десктопное приложение для оркестрации локального инстанса Lampac с собственным минималистичным GUI."
 # robotsNoIndex: true
 ShowRssButtonInSectionTermList: false
 
