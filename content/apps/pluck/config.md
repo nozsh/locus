@@ -1,10 +1,10 @@
 ---
-draft: true
+# draft: true
 weight: 30
 # url: "" # slug
 title: "⚗️ Конфиг"
-description: "Как править конфиг."
-summary: "Как править конфиг."
+description: "Настройки приложения и конфиг Lampac."
+summary: "Настройки приложения и конфиг Lampac."
 # date: 2001-01-29
 # lastmod: 2001-01-29
 # categories: [""] # ["cat 1", "cat 2"]
@@ -47,3 +47,9 @@ cover:
   relative: true # when using page bundles set this to true
   hidden: true # only hide on current single page
 ---
+
+В разделе «Конфиг» находятся настройки самого Pluck и встроенный редактор `init.conf` -- файла конфигурации Lampac.
+
+Править `init.conf` можно прямо здесь текстом, без сторонних программ. Описание доступных параметров есть в [документации Lampac](https://docs.lampac.dev/configuration/overview?sl).
+
+Редактор автоматически проверяет JSON на ошибки. Если были внесены изменения и синтаксис в порядке, становится активной кнопка «Сохранить и перезапустить» -- она применит правки и перезапустит Lampac.
